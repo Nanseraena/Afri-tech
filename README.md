@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # African Tech Opportunity Tracker
 
 A full-stack opportunity tracker for African early-career technologists.
@@ -15,3 +16,7 @@ Demo records are explicitly marked as demo data. Production deployment should se
 ## API surface
 
 `/api/opportunities/` supports filtering, search, ordering and pagination. JWT tokens are issued from `/api/auth/token/`; authenticated users can only read or modify their own `/api/saved-opportunities/`, `/api/applications/`, application history and `/api/profile/` data.
+=======
+# Afri-tech
+African Tech Opportunity Tracker.
+>>>>>>> a03458b7fbda8df2ceb337f892a0947d3093b170
