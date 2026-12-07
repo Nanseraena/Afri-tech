@@ -1,0 +1,4 @@
+from django.db import models
+class Opportunity(models.Model):
+ title=models.CharField(max_length=200);organisation=models.CharField(max_length=160);description=models.TextField();category=models.CharField(max_length=40,db_index=True);funding_type=models.CharField(max_length=40,blank=True);country=models.CharField(max_length=80,db_index=True);eligibility_region=models.CharField(max_length=120,blank=True);experience_level=models.CharField(max_length=80,blank=True);application_open_date=models.DateField(null=True,blank=True);application_deadline=models.DateField(db_index=True);official_application_url=models.URLField(blank=True);requirements=models.TextField(blank=True);benefits=models.TextField(blank=True);created_at=models.DateTimeField(auto_now_add=True);updated_at=models.DateTimeField(auto_now=True)
+ class Meta:ordering=['application_deadline'];indexes=[models.Index(fields=['category','application_deadline'])]

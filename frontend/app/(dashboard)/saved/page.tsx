@@ -1,0 +1,2 @@
+import {Shell} from '@/components/shell';import {OpportunityCard} from '@/components/opportunity-card';import {opportunities} from '@/lib/data';
+export default function Saved(){return <Shell><p className="label">YOUR SHORTLIST</p><h1 className="mt-2 text-3xl font-bold">Saved opportunities</h1><p className="mt-2 text-muted">The opportunities you want to come back to.</p><div className="grid-opps mt-7 grid gap-5 md:grid-cols-2 xl:grid-cols-3">{opportunities.slice(1,3).map(o=><OpportunityCard o={o} key={o.id}/>)}</div></Shell>}

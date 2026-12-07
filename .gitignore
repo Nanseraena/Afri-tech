@@ -1,0 +1,34 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Python / Django
+backend/.venv/
+backend/venv/
+__pycache__/
+*.py[cod]
+*.sqlite3
+backend/db.sqlite3
+*.log
+.pytest_cache/
+.mypy_cache/
+staticfiles/
+media/
+
+# Node / Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.turbo/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editor and operating system files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
